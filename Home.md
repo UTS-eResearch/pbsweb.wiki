@@ -6,7 +6,7 @@ Search for the TODO strings in the code.
 
 ## IMPORTANT CHANGES
 
-I haved changed the name of the "master" branch to "main". It's now considered best practice to not use some terms like master and slave as they are overladen with other meanings to other people. So if you had cloned this repo previously you will need to do some small changes. 
+In February 2024 I changed the name of the "master" branch to "main". It's now considered best practice to not use some terms like master and slave as they are overladen with other meanings to other people. So if you had cloned this repo previously you will need to do some small changes. 
 
 Download objects and refs: `$ git fetch origin`    
 Set the main branch's tracking information for upstream: `$ git branch -u origin/main main`    
